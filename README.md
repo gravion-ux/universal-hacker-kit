@@ -24,6 +24,14 @@ report a triager can't replay. This kit exists to close that gap.
 scope checks and testing guardrails, loaded at the start of every
 session so they apply whether you're hunting, drafting or reviewing.
 
+**A machine-checkable quality gate** — `tools/finding_gate.py`
+fingerprints every finding (target, class, endpoint, parameter, root
+cause), blocks exact duplicates, flags near-duplicates for merging,
+and runs the 7-Question accuracy gate with fixed confidence
+thresholds (confirmed ≥ 80). A finding that fails dedup or any gate
+question is never labelled confirmed. Thresholds and verdicts live
+in `data/finding-quality-gate.json`.
+
 **Four skills:**
 
 | Skill | Command (Claude Code) | What it does |

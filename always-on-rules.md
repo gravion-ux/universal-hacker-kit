@@ -30,6 +30,14 @@ others). These rules govern every session in this workspace.
   changelog and patch diffs, public CVE/advisory databases, write-ups,
   and the hunter's own submission history. Use the `dedupe` skill and
   record its verdict in the draft.
+- Fingerprint every finding before drafting (target, class, endpoint,
+  parameter, root cause — `tools/finding_gate.py`). An exact
+  fingerprint match is a confirmed duplicate: stop. The same root
+  cause through a different parameter is a likely near-duplicate:
+  merge it or justify it in writing. Then run the 7-Question accuracy
+  gate; one wrong answer downgrades or kills the finding. Only
+  findings at confirmed confidence (≥ 80) with a clean gate get the
+  READY label.
 
 ## Scope before enthusiasm
 
