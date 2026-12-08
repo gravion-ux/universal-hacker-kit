@@ -32,10 +32,11 @@ thresholds (confirmed ≥ 80). A finding that fails dedup or any gate
 question is never labelled confirmed. Thresholds and verdicts live
 in `data/finding-quality-gate.json`.
 
-**Four skills:**
+**Five skills:**
 
 | Skill | Command (Claude Code) | What it does |
 |---|---|---|
+| Hunt router | `/uhk:hunt` | Maps a surface/class to the matching specialist skill in Claude-BugHunter (elementalsouls), wrapped in scope + dedupe + evidence discipline |
 | Dedupe verifier | `/uhk:dedupe` | Five-source duplicate check (platform search, vendor changelog/patch diff, CVE databases, write-ups, your own history) with a CLEAR / LIKELY / CONFIRMED verdict — run *before* drafting |
 | Report writing | `/uhk:write` | Report structure, per-section rules and per-platform field checks (HackerOne, Bugcrowd, Intigriti, YesWeHack, Patchstack) |
 | Pre-submission triage | `/uhk:triage` | A strict 7-Question Gate plus scope, PoC and AI-slop passes; verdict READY / NEEDS WORK / DO NOT SUBMIT |

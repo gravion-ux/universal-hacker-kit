@@ -1,1 +1,14 @@
-{"description":"Universal Hacker Kit: triager-grade bug bounty reports on any platform, with any AI — dedupe-first, evidence-only.","name":"universal-hacker-kit","owner":{"name":"Priyanshu Kumar Thakur"},"plugins":[{"description":"Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.","name":"uhk","source":"."}]}
+{
+  "description": "Universal Hacker Kit: triager-grade bug bounty reports on any platform, with any AI \u2014 dedupe-first, evidence-only.",
+  "name": "universal-hacker-kit",
+  "owner": {
+    "name": "Priyanshu Kumar Thakur"
+  },
+  "plugins": [
+    {
+      "description": "Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a hunt class-router, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.",
+      "name": "uhk",
+      "source": "."
+    }
+  ]
+}
