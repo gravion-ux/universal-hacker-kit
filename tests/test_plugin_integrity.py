@@ -103,7 +103,7 @@ def test_skill_bodies_are_substantive():
 
 def test_skill_count_matches_documented_claims():
     count = len(skill_dirs())
-    words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
+    words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight"}
     heading = f"**{words[count]} skills:**"
     assert heading in README.read_text(encoding="utf-8"), (
         "README skill-count heading is stale"

@@ -32,10 +32,11 @@ thresholds (confirmed ≥ 80). A finding that fails dedup or any gate
 question is never labelled confirmed. Thresholds and verdicts live
 in `data/finding-quality-gate.json`.
 
-**Five skills:**
+**Six skills:**
 
 | Skill | Command (Claude Code) | What it does |
 |---|---|---|
+| Discover | `/uhk:discover` | Random site discovery lane: rotate niche/region for fresh custom-built sites, program/VDP/security.txt check first, passive-only recon, HIGH/MEDIUM/LOW lead ranking, direct responsible-disclosure route when no program exists |
 | Hunt router | `/uhk:hunt` | Maps a surface/class to the matching specialist skill in Claude-BugHunter (elementalsouls), wrapped in scope + dedupe + evidence discipline |
 | Dedupe verifier | `/uhk:dedupe` | Five-source duplicate check (platform search, vendor changelog/patch diff, CVE databases, write-ups, your own history) with a CLEAR / LIKELY / CONFIRMED verdict — run *before* drafting |
 | Report writing | `/uhk:write` | Report structure, per-section rules and per-platform field checks (HackerOne, Bugcrowd, Intigriti, YesWeHack, Patchstack) |
@@ -67,7 +68,10 @@ this finding").
 
 ## How it works
 
-1. **Find** the bug (your craft, your tools).
+1. **`/uhk:discover`** — find fresh targets yourself: rotate niche
+   and region, check for a program/VDP first, passive recon only
+   until permission exists, rank the leads. Then find the bug
+   (your craft, your tools).
 2. **`/uhk:dedupe`** — five checks, one verdict. A duplicate dies here,
    for free, instead of on the platform, at reputation cost.
 3. **`/uhk:write`** — the report is built from your verified notes:

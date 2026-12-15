@@ -2,7 +2,7 @@
   "author": {
     "name": "Priyanshu Kumar Thakur"
   },
-  "description": "Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a hunt class-router, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.",
+  "description": "Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a random-site discovery lane, a hunt class-router, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.",
   "homepage": "https://github.com/gravion-ux/universal-hacker-kit",
   "keywords": [
     "bug-bounty",
@@ -14,10 +14,11 @@
     "bugcrowd",
     "intigriti",
     "yeswehack",
-    "patchstack"
+    "patchstack",
+    "discovery"
   ],
   "license": "MIT",
   "name": "uhk",
   "repository": "https://github.com/gravion-ux/universal-hacker-kit",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "description": "Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a hunt class-router, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.",
+      "description": "Triager-grade bug bounty reports on any platform, with any AI: always-on evidence discipline, a random-site discovery lane, a hunt class-router, a dedupe verifier, report writing, pre-submission triage and per-class gotchas.",
       "name": "uhk",
       "source": "."
     }
